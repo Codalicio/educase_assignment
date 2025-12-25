@@ -18,6 +18,7 @@ export default function Signin() {
                 type="email"
                 placeholder="Enter email address"
                 valueOfInput={""}
+                readValue={false}
               />
 
               <FloatingInput
@@ -25,6 +26,7 @@ export default function Signin() {
                 type="password"
                 placeholder="Enter password"
                 valueOfInput={""}
+                readValue={false}
               />
             </div>
             <button className="bg-[#6C25FF4B] opacity-100 cursor-pointer text-[#1D2226] text-base text-center sm:text-[17px] rounded-md py-3 w-full">
